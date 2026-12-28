@@ -10,7 +10,7 @@
 - **Sensor Network Mapping**: Visual grid-based map showing distributed monitoring stations with status indicators
 - **Intelligent Alert System**: Automated threshold-based notifications with severity classification (Good/Warning/Danger)
 - **Data Export**: One-click CSV export functionality for reporting and compliance
-- **Responsive Design**: Glass-morphism UI optimized for desktop, tablet, and mobile devices 
+- **Responsive Design**: Glass-morphism UI optimized for desktop, tablet, and mobile devices  
 - **Configurable Thresholds**: Customizable alert boundaries for all water quality parameters
 - **Multi-Station Support**: Track multiple monitoring points simultaneously
 
